@@ -1,0 +1,93 @@
+.navbar {
+    position: sticky;
+    top: 0px;
+    z-index: 1;
+    background: var(--light);
+    box-shadow: 0 0 8px 5px var(--shadow-md);
+
+    &.navbar-height {
+        height: 4rem;
+        display: flex;
+    }
+
+    .navbar-collapse {
+        & .navbar-nav {
+            list-style: none;
+
+            & .nav-item {
+                & .nav-link {
+                    font-size: 16px;
+                    text-decoration: none;
+                    background-color: transparent;
+                    padding: 8px;
+                    margin: 0px 2px 0;
+                    color: #2c2c4b;
+                    transition: 0.3s;
+
+                    &:hover {
+                        color: #1a349b;
+                    }
+                }
+
+                &.active {
+                    & .nav-link {
+                        background-image: linear-gradient(-90deg, #ffdc1d, #ffc359) !important;
+                        border-radius: 4px;
+                    }
+                }
+            }
+        }
+
+        & .home-btn {
+            background: #ffcd3433;
+            border-color: #ffcd34;
+            border-width: 1px;
+            border-style: solid;
+            text-align: center;
+            color: #1a349b;
+            font-size: 14px;
+            text-decoration: none;
+        }
+    }
+
+    & .navbar-brand {
+        & .header-logo {
+            width: 7rem;
+        }
+    }
+
+    .dropdown-toggle {}
+
+    .profile-dropdown {
+        width: 132px;
+        background: var(--light);
+        box-shadow: 0 0 $size-06 $size-01 var(--grey-black-04);
+        position: absolute;
+        right: $size-08;
+        top: $size-60;
+        overflow: hidden;
+        border-radius: $size-02;
+        z-index: 9;
+        cursor: pointer;
+
+        & a {
+            width: 100%;
+            color: var(--base-black);
+            text-decoration: none;
+            display: block;
+        }
+
+        & .dropdown-item {
+            padding: $size-08;
+
+            &:hover {
+                background-color: var(--blue);
+                color: var(--light);
+
+                & a {
+                    color: var(--light);
+                }
+            }
+        }
+    }
+}

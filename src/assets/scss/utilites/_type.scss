@@ -1,0 +1,53 @@
+// @font-face {
+//     font-family: 'font-regular';
+//     src: url('/fonts/Lora-Regular.woff'), url('../../fonts/Lora-Regular.woff');
+//     font-display: swap;
+//     font-weight: normal;
+//     font-style: normal;
+// }
+// @font-face {
+//   font-family: 'font-regular';
+//   src: url('../fonts/Roboto-Regular.woff'), url('../fonts/Roboto-Regular.woff');
+//   font-display: swap;
+//   font-weight: normal;
+//   font-style: normal;
+// }
+
+// @font-face {
+//   font-family: 'font-medium';
+//   src: url('../fonts/Roboto-Medium.woff'), url('../fonts/Roboto-Medium.woff');
+//   font-display: swap;
+//   font-weight: normal;
+//   font-style: normal;
+// }
+
+// @font-face {
+//   font-family: 'font-semibold';
+//   src: url('../fonts/Roboto-Medium.woff'), url('../fonts/Roboto-Medium.woff');
+//   font-display: swap;
+//   font-weight: normal;
+//   font-style: normal;
+// }
+
+:root {
+  --primary-font-regular: 'font-regular';
+  --primary-font-medium: 'font-medium';
+  --primary-font-semibold: 'font-semibold';
+}
+
+
+$primary-font-regular: var(--primary-font-regular);
+$primary-font-medium: var(--primary-font-medium);
+$primary-font-semibold: var(--primary-font-semibold);
+
+.font-regular {
+  font-family: $primary-font-regular;
+}
+
+.font-medium {
+  font-family: $primary-font-medium;
+}
+
+.font-semibold {
+  font-family: $primary-font-semibold;
+}

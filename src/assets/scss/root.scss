@@ -1,0 +1,43 @@
+// ----------utilities--------
+
+@import './utilites/type';
+@import './utilites/colors';
+@import './utilites/variables';
+@import './utilites/mixins';
+@import './utilites/elements';
+
+// -----------base-----------------
+
+@import './base/cstm-bootstrap';
+
+
+// ----------components-------------
+
+@import './components/animations';
+@import './components/button';
+@import './components/calendar';
+@import './components/courosel';
+@import './components/courser';
+@import './components/dropdown';
+@import './components/editor';
+@import './components/fiter';
+@import './components/icons';
+@import './components/input-type';
+@import './components/input';
+@import './components/loader';
+@import './components/multi-select';
+@import './components/popover';
+@import './components/skelton';
+@import './components/toasty';
+@import './components/tooltip';
+
+
+// -------------pages--------
+
+@import './pages/landing';
+
+// ------------main-----------
+
+@import './main/cstm';
+@import './main/global';
+

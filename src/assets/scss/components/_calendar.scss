@@ -1,0 +1,139 @@
+.picker-container {
+    position: fixed;
+    top: 90%;
+    display: flex;
+    gap: $size-08;
+    z-index: 11;
+
+    .picker {
+        width: fit-content;
+        background-color: $bg-light;
+        border: 1px solid $br-input;
+        padding: $size-16;
+        border-radius: 4px;
+        @extend .shadow--sm !optional;
+        z-index: $z-index-1;
+
+        .calendar-picker {
+
+            .calendar-header {
+                width: 100%;
+                display: flex;
+                gap: $size-04;
+                justify-content: space-between;
+
+                .css-b62m3t-container {
+                    width: 100px;
+                }
+            }
+
+            .calendar-grid {
+                display: grid;
+                grid-template-columns: repeat(7, 1fr);
+                gap: 5px;
+                margin-top: $size-10;
+
+                .calendar-day-header {
+                    padding: $size-04 0;
+                    text-align: center;
+                    font-size: $size-12;
+                }
+
+                .calendar-day {
+                    @include flex-box($justify: center);
+                    padding: $size-08;
+                    background-color: $bg-light;
+                    border-radius: 50%;
+                    cursor: pointer;
+                    transition: background-color 0.3s ease;
+
+                    &.active {
+                        background-color: $bg-light;
+                        border: 1px solid $primary;
+                    }
+
+                    &.selected {
+                        background-color: $primary;
+                        color: $bg-light;
+
+                        &:hover {
+                            background-color: $primary;
+                            color: $bg-light;
+                        }
+                    }
+
+                    &.today {
+                        outline: 2px solid $primary;
+                    }
+
+                    &.disabled {
+                        // color: $bg-white-dark;
+                    }
+
+                    &:hover {
+                        background-color: $primary-60;
+                    }
+
+                }
+            }
+        }
+
+        & .time-select {
+
+            &.overview {
+                background-color: $bg-light;
+                color: $text-main;
+                border: 1px solid var(--grey-black-06);
+                border-radius: .25rem;
+                width: auto;
+                margin: $size-16 $size-08 $size-08 $size-08;
+                padding: $size-08;
+            }
+        }
+    }
+
+    .time-picker {
+        &.time {
+            max-height: 250px;
+            overflow-y: auto;
+            overflow-x: hidden;
+            text-align: center;
+        }
+
+        .time-picker select {
+            width: max-content;
+            padding: $size-10;
+            font-size: $size-16;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            background-color: $bg-light;
+            color: #333;
+
+            &:focus {
+                outline: none;
+                border-color: $br-input-hover;
+            }
+
+            option {
+                padding: $size-10;
+            }
+
+
+        }
+
+        .time-select {
+            width: 100%;
+            padding: $size-08 $size-16;
+
+            &:hover {
+                background-color: $primary-60;
+                cursor: pointer;
+            }
+
+            &.selected {
+                background-color: $primary;
+                color: $bg-light;
+            }
+        }
+    }
+}

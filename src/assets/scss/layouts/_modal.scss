@@ -1,0 +1,219 @@
+// Variables
+$modal-zindex: 1000;
+$modal-backdrop-bg: rgba(0, 0, 0, 0.5);
+$modal-border-radius: $size-08;
+$modal-box-shadow: 0 $size-04 $size-20 rgba(0, 0, 0, 0.15);
+$modal-transition: all 0.3s ease;
+
+$modal-header-padding: $size-16 $size-20;
+$modal-body-padding: $size-20;
+$modal-footer-padding: $size-16 $size-20;
+
+$btn-padding: $size-08 $size-16;
+$btn-border-radius: $size-04;
+
+// Modal Base Styles
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+
+  &.modal-show {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .modal-dialog {
+    position: relative;
+    width: 90%;
+    max-width: 31.25rem;
+    margin: 0 auto;
+    transition: transform 0.3s ease;
+    transform: translateY(-1.25rem);
+
+    .modal-show & {
+      transform: translateY(0);
+    }
+  }
+
+  .modal-content {
+    position: relative;
+    background-color: var(--light);
+    border-radius: $size-08;
+    box-shadow: 0 $size-04 $size-20 rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+  }
+}
+
+// Modal Sizes
+.modal-dialog {
+  &.dialog-centered {
+    max-width: 31.25rem;
+  }
+
+  &.modal-sm {
+    max-width: 30%;
+  }
+
+  &.modal-md {
+    max-width: 45%;
+  }
+
+  &.modal-lg {
+    max-width: 60%;
+  }
+
+  &.modal-xl {
+    max-width: 80%;
+  }
+}
+
+
+// Modal Header
+.modal-header {
+  padding: $size-16 $size-20;
+  // border-bottom: $size-01 solid #eee;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: solid $size-01 var(--grey-black-20);
+
+  .modal-title {
+    margin: 0;
+    // font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--grey-black-90);
+  }
+
+  .modal-close {
+    background: none;
+    border: none;
+    font-size: $size-24;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1;
+    color: var(--grey-black-80);
+
+    &:hover {
+      color: var(--grey-black-90);
+    }
+  }
+}
+
+// Modal Body
+.modal-body {
+  padding: $size-20;
+  max-height: calc(100vh - 10rem);
+  overflow-y: auto;
+
+  .modal-loader {
+    display: flex;
+    justify-content: center;
+    padding: $size-40 0;
+  }
+}
+
+// Modal Footer
+.modal-footer {
+  padding: $size-16 $size-20;
+  border-top: solid $size-01 var(--grey-black-20);
+  display: flex;
+  justify-content: flex-end;
+  gap: $size-10;
+}
+
+// Button Styles
+.btn {
+  padding: $btn-padding;
+  border-radius: $btn-border-radius;
+  font-size: $size-14;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: $size-01 solid transparent;
+
+  &-orange {
+    background-color: #ff6b35;
+    color: white;
+
+    &:hover {
+      background-color: #e05a2b;
+    }
+  }
+}
+
+.cancel-button {
+  background-color: #f0f0f0;
+  color: #333;
+
+  &:hover {
+    background-color: #e0e0e0;
+  }
+}
+
+// Loader Styles
+.submit-loader {
+  display: inline-block;
+  margin-right: $size-08;
+  vertical-align: middle;
+
+  .loader {
+    border: $size-02 solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    border-top: $size-02 solid var(--light);
+    width: $size-16;
+    height: $size-16;
+    animation: spin 1s linear infinite;
+    display: inline-block;
+  }
+}
+
+// Animations
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+// Responsive
+// ========
+.late-module-section {
+  position: absolute;
+  z-index: 99;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #00000057;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 $size-16;
+
+  .late-module {
+    width: 31.25rem;
+    max-width: 100%;
+    border-radius: $size-08;
+  }
+}
+
+// ========
+@media (min-width: 768px) {
+  .modal-dialog {
+    width: auto;
+  }
+}

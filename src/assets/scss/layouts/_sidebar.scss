@@ -1,0 +1,248 @@
+.sidenav-container {
+  width: 3.75rem;
+  position: sticky;
+  top: 0;
+  min-height: 100%;
+  background: var(--light);
+  color: $text-main;
+  box-shadow: $size-02 0 $size-10 rgba(0, 0, 0, 0.1);
+  overflow-y: auto;
+  overflow-x: hidden;
+  // scrollbar-width: none;
+  // scrollbar-color: #34495e #2c3e50;
+  transition: width .5s ease;
+
+
+  .sidenav-link {
+    display: flex;
+    align-items: center;
+    padding: 0 $size-10;
+    color: #2c3e50;
+    border-bottom: solid $size-01 var(--grey-black-10);
+
+    &:hover {
+      background-color: var(--yellow);
+
+      .link-text {
+        color: var(--grey-black-80);
+      }
+    }
+
+    .link-icon {
+      font-size: 1.125rem;
+      padding: $size-08;
+      color: var(--grey-black-80);
+    }
+
+    .link-text {
+      cursor: pointer;
+       color: var(--grey-black-80);
+    }
+
+  }
+
+  .sidenav-submenu {
+    .sidenav-subitem {
+      .sidenav-sublink {
+        padding: $size-08 $size-16 $size-08 2.8rem;
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: -webkit-fill-available;
+        font-size: $size-14;
+
+        &:hover {
+          background-color: var(--yellow);
+          text-decoration: none;
+          color: #2c3e50;
+        }
+      }
+
+      .sidenav-subsubmenu {
+        .sidenav-subsubitem {
+          color: $text-main;
+          padding: $size-08 $size-16 $size-08 3.5rem;
+
+          &:hover {
+            background-color: var(--yellow);
+            text-decoration: none;
+
+            .sidenav-subsubitem-link {
+              color: #2c3e50;
+            }
+          }
+
+          .sidenav-subsubitem-link {
+            text-decoration: none;
+            color: $text-main;
+          }
+        }
+      }
+    }
+  }
+
+  &.mobile-container {
+    position: fixed;
+    top: 5rem;
+    left: 0;
+    padding: 0;
+    z-index: 99999;
+    background: transparent;
+
+    &.hide-side-nav {
+      width: 0;
+
+      .sidenav-menu {
+        width: 0;
+      }
+    }
+
+    &.open-side-nav {
+      width: 100vw;
+
+      .sidenav-menu {
+        width: 80vw;
+        transition: width 0.5s ease;
+        position: relative;
+        z-index: 1;
+        height: calc(100vh - 5rem);
+      }
+
+      &::before {
+        content: "";
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        background-color: var(--overlay-modal);
+        right: 0;
+        z-index: 1;
+      }
+    }
+
+  }
+
+}
+
+.sidenav-menu {
+  box-shadow: 0 $size-02 $size-10 0 #0000001a;
+  transition: width 0.5s ease;
+  height: 100%;
+  padding: $size-20 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background: var(--light);
+
+  &::-webkit-scrollbar {
+    width: $size-04;
+  }
+
+  // &:hover {
+  //   &::-webkit-scrollbar {
+  //     width: $size-04;
+  //   }
+  // }
+
+  &::-webkit-scrollbar-track {
+    background: var(--light);
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: var(--grey-black-20);
+    border-radius: $size-40;
+  }
+}
+
+.sidenav-container:hover {
+  width: 18.75rem;
+}
+
+.sidenav-container.hide-side-nav p {
+  opacity: 0;
+}
+
+.sidenav-container.hide-side-nav:hover {
+  p {
+    opacity: 1;
+  }
+
+}
+
+.sidenav-container.open-side-nav {
+  width: 15.625rem;
+  min-width: 15.625rem;
+}
+
+
+.sidenav-item-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+
+.hamburger {
+  position: absolute;
+  right: 0;
+  // margin-left: $size-10;
+  // width: $size-40;
+  // height: $size-40;
+  // border-radius: $size-10;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  cursor: pointer;
+  overflow: hidden;
+  position: relative;
+  transition: all .3s ease-in-out;
+  margin-top: $size-08;
+
+  & i {
+    font-size: $size-24;
+    color: var(--blue);
+
+  }
+}
+
+
+
+.sidenav-sublink {
+  color: $text-main;
+}
+
+.link-chevron {
+  font-size: $size-12;
+  transition: transform 0.3s ease;
+}
+
+.logo-section {
+  &-width {
+    width: 14.875rem;
+    min-width: 14.875rem;
+  }
+
+  &-icon {
+    & .hamburger {
+      margin-left: 8px;
+    }
+  }
+}
+
+// .link-content {
+//   &.link-dot {
+//     position: relative;
+//     font-size: 12px;
+
+//     &:before {
+//       content: '';
+//       width: 3px;
+//       height: 3px;
+//       background: var(--grey-black-50);
+//       position: absolute;
+//       border-radius: 100%;
+//       top: 50%;
+//       transform: translate(0, -50%);
+//       left: -14px;
+//     }
+//   }
+// }

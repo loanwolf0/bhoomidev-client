@@ -1,0 +1,498 @@
+.sc-form-group {
+    padding-bottom: 1rem;
+    position: relative;
+
+    &.sc-input-form {
+        & .form-input {
+            height: $size-24;
+            min-height: $size-24;
+        }
+    }
+
+    .form-label {
+        font-size: $size-14;
+        margin-bottom: .15rem;
+        display: block;
+    }
+
+    .form-input {
+        @include input;
+
+        &::placeholder {
+            color: $text-placeholder;
+            font-size: $size-14 !important;
+        }
+
+        &.album_input {
+            height: 1.875rem;
+            min-height: 1.875rem;
+            border-radius: $size-04 0 0 $size-04;
+            border-right: none;
+        }
+    }
+
+
+
+
+
+    .fu-select-wrapper {
+        position: relative !important;
+        // border: $size-01 solid $br-input !important;
+        background: $bg-input !important;
+        box-shadow: transparent !important;
+
+        // border: none !important;
+        &:focus-visible {
+            outline: transparent !important;
+            // border: transparent !important;
+        }
+
+        .css-13cymwt-control {
+            position: relative;
+        }
+
+        &:focus-within {
+            .fu-select__control {
+                outline: none;
+                box-shadow: none;
+                z-index: 9;
+            }
+        }
+    }
+
+    .css-13cymwt-control {
+        box-shadow: none !important;
+        background-color: transparent;
+    }
+
+    .fu-select__control {
+        border: $size-01 solid $br-input !important;
+        background: $bg-input !important;
+        box-shadow: transparent !important;
+
+        .fu-select__menu-list {
+            padding: 0 !important;
+        }
+
+        &:hover {
+            border: $size-01 solid $br-input-hover !important;
+        }
+    }
+
+    .css-t3ipsp-control {
+        box-shadow: none !important;
+
+        &:hover {
+            border-color: $br-input-hover !important;
+            box-shadow: 0 0 0 0 transparent !important;
+        }
+    }
+
+    .fu-select__menu-portal {
+        z-index: 10 !important;
+
+        .fu-select__menu {
+            .fu-select__control {
+                border: $size-01 solid $br-input !important;
+                background: $bg-input !important;
+                box-shadow: transparent !important;
+
+                .fu-select__menu-list {
+                    padding: 0 !important;
+                }
+
+                &:hover {
+                    border: $br-input-hover !important;
+                }
+            }
+
+        }
+    }
+
+
+    .form-group-icon {
+        position: relative;
+
+        .action-icon {
+            position: absolute;
+            right: $size-16;
+            top: $size-12;
+            color: var(--grey-black-50);
+        }
+    }
+
+    & .sc-input-search {
+        font-size: $size-14;
+        font-weight: 500;
+        background-color: var(--grey-black-02);
+        border: $size-01 solid var(--grey-black-20);
+        transition: 0.3s;
+        color: var(--base-black);
+        box-shadow: none;
+        border-radius: $size-04;
+        padding: $size-08 $size-16;
+        width: 100%;
+        min-width: 100%;
+        height: 2.375rem;
+        min-height: 2.375rem;
+        outline: none;
+
+        // text-overflow: ellipsis;
+        // white-space: nowrap;
+        // overflow: hidden;
+        &-xs {
+            resize: none;
+            min-height: 3rem;
+        }
+
+        &-lg {
+            resize: none;
+            min-height: 7rem;
+        }
+
+        &-xl {
+            resize: none;
+            min-height: 10rem;
+        }
+    }
+
+    &.sc-miltiselect-input {
+        .fu-select__indicator.fu-select__dropdown-indicator.css-1xc3v61-indicatorContainer {
+            padding-top: $size-04;
+            padding-bottom: $size-04;
+        }
+
+        .css-13cymwt-control {
+            min-height: $size-32 !important;
+            height: $size-32 !important;
+
+            &:focus-visible {
+                min-height: $size-32;
+                height: $size-32;
+            }
+        }
+
+        .fu-select-wrapper {
+            &:focus-within {
+                .fu-select__control {
+                    outline: none;
+                    box-shadow: none;
+                    height: $size-32;
+                    min-height: $size-32;
+                }
+            }
+        }
+    }
+
+    .input-search {
+        .sc-search-input {
+            height: 2.375rem;
+            padding: 0 $size-32;
+            border: solid $size-01 #ddd;
+            outline: none;
+            border-radius: $size-04;
+            font-size: $size-14;
+            background: unset;
+            width: 100%;
+        }
+
+        & .search-icon {
+            position: absolute;
+            top: 50%;
+            transform: translate(0, -50%);
+            font-size: $size-14;
+            left: $size-10;
+            color: #ddd;
+        }
+
+        & .x-btn {
+            position: absolute;
+            right: $size-08;
+            top: 50%;
+            transform: translate(0, -50%);
+            color: #ddd;
+        }
+    }
+
+    &.sc-form-date {
+        .fu-time-picker {
+            & input {
+                -webkit-box-sizing: border-box;
+                box-sizing: border-box;
+                display: inline-block;
+                width: 100%;
+                min-width: 0;
+                min-height: 2.375rem;
+                line-height: 18.75px;
+                background-image: none;
+                background-color: var(--grey-black-02);
+                border: $size-01 solid var(--grey-black-20);
+                -webkit-transition: all 0.3s;
+                transition: all 0.3s;
+                color: var(--grey-black-80);
+                box-shadow: none;
+                border-radius: 0.25rem;
+                padding: 0 1rem;
+                font-size: 0.875rem;
+                font-weight: 500;
+
+                &:focus-visible {
+                    outline: none;
+                }
+            }
+        }
+    }
+
+    & .icon-position {
+        position: absolute;
+        top: 50%;
+        right: $size-12;
+        transform: translate(0, -30%);
+        color: var(--grey-black-50);
+        cursor: pointer;
+
+        &:hover {
+            color: var(--grey-black-80);
+        }
+    }
+}
+
+.su-search-input {
+    border: $size-01 solid var(--grey-black-20);
+    padding: $size-04 $size-08;
+    border-radius: $size-04;
+    min-height: 2.375rem;
+}
+
+.fu-input-wrap {
+    .fu-label {
+        font-size: 0.875rem !important;
+        margin-bottom: 0.15rem !important;
+        display: block;
+    }
+
+    .fu-input-group {
+        @include input;
+        display: flex;
+        align-items: center;
+
+        .fu-input {
+            background: transparent !important;
+            border: transparent;
+            outline: transparent !important;
+            font-size: $size-14;
+            color: var(--grey-black-80);
+        }
+    }
+}
+
+.react-international-phone-input {
+    width: 100%;
+    background-color: var(--light) !important;
+    color: var(--base-black) !important;
+    border: $size-01 solid var(--grey-black-20) !important;
+}
+
+.react-international-phone-country-selector-button {
+    background-color: var(--light) !important;
+    color: var(--base-black) !important;
+    border: $size-01 solid var(--grey-black-20) !important;
+}
+
+.sc-multi-input {
+    .fu-select__indicator {
+        padding: $size-04;
+    }
+
+    .fu-select__indicators {
+        height: 1.875rem;
+    }
+
+    .fu-select__value-container {
+        height: 1.875rem;
+    }
+
+    .fu-select__control {
+        height: 1.875rem;
+        min-height: 1.875rem;
+        width: 3.75rem;
+    }
+}
+
+.form-check {
+    .form-check-input {
+        padding: 0;
+        height: initial;
+        width: initial;
+        margin-bottom: 0;
+        display: none;
+        cursor: pointer;
+
+        &:checked+label:before {
+            content: "";
+            border: $size-02 solid var(--orange);
+        }
+
+        &:checked+label span {
+            color: var(--blue);
+        }
+
+        &:checked+label:after {
+            content: "\f00c";
+            display: block;
+            padding: $size-06 $size-08;
+            position: absolute;
+            top: $size-02;
+            left: $size-02;
+            font: normal normal normal 13px / 1 FontAwesome;
+            color: var(--blue);
+        }
+
+    }
+
+    .form-check-label {
+        position: relative;
+        cursor: pointer;
+        margin-bottom: 0;
+        height: 1.75rem;
+        display: flex;
+        align-items: center;
+
+        &:before {
+            content: "\f00d";
+            -webkit-appearance: none;
+            background-color: transparent;
+            border: $size-02 solid var(--grey-black-20);
+            padding: $size-01 3px;
+            cursor: pointer;
+            margin-right: $size-12;
+            font: normal normal normal 13px / 1 FontAwesome;
+            color: var(--grey-black-20);
+            min-width: $size-20;
+            min-height: $size-20;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: $size-02;
+        }
+
+
+    }
+}
+
+.css-13cymwt-control {
+    background-color: unset !important;
+}
+
+.fu-select__control {
+    &--is-focused {
+        z-index: 999 !important;
+    }
+
+    &--menu-is-open {
+        z-index: 999 !important;
+    }
+}
+
+// .fu-select__menu-portal{
+//         z-index: 10 !important;
+// }
+//  ============
+
+
+
+
+
+
+//  New Custom Time Picker Styles ============
+.time-picker-container {
+    // position: relative;
+    // display: flex;
+    // align-items: center;
+    // // gap: 8px;
+    // width: 100%;
+
+    .ph-clock {
+        color: #6b7280; // Typical secondary text color
+    }
+
+    input {
+        width: 100%;
+        padding: 8px 12px;
+        border: 1px solid var(--grey-black-20); // Typical input border color
+        border-radius: 4px;
+        background-color: var(--light); // White background
+        color: #111827; // Dark text color
+        font-size: 14px;
+
+        &:focus {
+            outline: none;
+            // border-color: #3b82f6; // Blue border for focus
+            // box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2); // Blue shadow
+        }
+
+        &:disabled {
+            background-color: #f3f4f6; // Light gray for disabled
+            cursor: not-allowed;
+        }
+    }
+
+    button[type='button'] {
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 0;
+        color: #6b7280; // Secondary text color
+
+        &:hover {
+            color: #111827; // Dark text on hover
+        }
+    }
+
+    .time-picker-dropdown {
+        position: fixed;
+        background-color: var(--light); // White background
+        border: 1px solid var(--grey-black-20); // Light gray border
+        border-radius: 4px;
+        box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06); // Small shadow
+        z-index: 10; // Above most content
+        max-height: 250px;
+        overflow-y: auto;
+        width: 100%;
+
+        .time-picker-options {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            padding: 8px;
+
+            .time-option {
+                padding: 8px 12px;
+                text-align: center;
+                background-color: var(--light); // White background
+                box-shadow: 0 0 0.625rem rgba(0, 0, 0, 0.1);
+                border: 1px solid transparent;
+                border-radius: 4px;
+                cursor: pointer;
+                transition: all 0.2s ease;
+                color: var(--grey-black-80); // Dark text
+                font-size: 14px;
+
+                &:hover {
+                    background-color: #93c5fd; // Light blue hover
+                    color: #ffffff; // White text on hover
+                }
+
+                &.selected {
+                    background-color: #3b82f6; // Blue for selected
+                    color: #ffffff; // White text
+                    font-weight: 500;
+                }
+            }
+        }
+    }
+}
+
+.css-1dimb5e-singleValue {
+    color: var(--grey-black-80) !important;
+}
